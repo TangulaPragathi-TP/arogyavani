@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AROGYAVANI
 
 > **Speak once. Get a safe next step.**  
@@ -200,3 +201,7 @@ git push -u origin main
 ## License
 
 MIT — Built by **Team VORTEX (AG077)**.
+=======
+# arogyavani
+Bilingual AI powered healthcare voice assistant
+>>>>>>> origin/main

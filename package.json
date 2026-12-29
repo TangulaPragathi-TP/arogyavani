@@ -1,0 +1,37 @@
+{
+  "name": "arogyavani",
+  "version": "0.1.0",
+  "description": "AROGYAVANI (Team AG077 - VORTEX): Multilingual (Telugu & English) healthcare voice AI assistant built on a zero-budget free stack.",
+  "main": "src/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "healthcare",
+    "voice-assistant",
+    "telugu",
+    "english",
+    "express",
+    "mongodb",
+    "openstreetmap",
+    "arogyavani"
+  ],
+  "author": "Team VORTEX (AG077)",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "mongoose": "^9.13.7",
+    "multer": "^2.5.0",
+    "pdf-parse": "^2.4.5"
+  }
+}

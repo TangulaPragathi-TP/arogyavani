@@ -1,0 +1,324 @@
+{
+  "lastReviewed": "2026-12-29",
+  "rangeNote": {
+    "en": "Reference ranges shown are general adult educational ranges only. Actual normal ranges vary by laboratory, age, sex, pregnancy status, and testing method. Always use the reference range printed on your own report and discuss results with a qualified doctor.",
+    "te": "ఇక్కడ చూపిన పరిధులు సాధారణ పెద్దల అవగాహన కోసం మాత్రమే. అసలైన సాధారణ పరిధులు ల్యాబ్, వయసు, లింగం, గర్భధారణ స్థితి మరియు పరీక్షా విధానాన్ని బట్టి మారతాయి. ఎప్పుడూ మీ నివేదికపై ఉన్న పరిధిని చూసి అర్హత గల వైద్యుడితో చర్చించండి."
+  },
+  "tests": [
+    {
+      "id": "hemoglobin",
+      "name": { "en": "Hemoglobin (Hb)", "te": "హీమోగ్లోబిన్ (Hb)" },
+      "aliases": ["hemoglobin", "haemoglobin", "hgb", "hb"],
+      "unit": "g/dL",
+      "reference": { "low": 12.0, "high": 17.5, "display": "12.0–17.5 g/dL (general adult; differs by sex & pregnancy)" },
+      "explanation": {
+        "en": "A protein in red blood cells that carries oxygen from the lungs to the rest of the body.",
+        "te": "ఊపిరితిత్తుల నుండి శరీరమంతా ఆక్సిజన్‌ను తీసుకెళ్లే ఎర్ర రక్త కణాల్లోని ప్రోటీన్."
+      },
+      "lowNote": {
+        "en": "Lower values are sometimes associated with anemia, iron deficiency, or blood loss. Ask a doctor before taking any supplements.",
+        "te": "తక్కువ విలువలు రక్తహీనత, ఐరన్ లోపం లేదా రక్త నష్టంతో సంబంధం కలిగి ఉండవచ్చు. ఎలాంటి సప్లిమెంట్లు తీసుకునే ముందు వైద్యుడిని అడగండి."
+      },
+      "highNote": {
+        "en": "Higher values can occur with dehydration or other conditions and should be reviewed by a doctor.",
+        "te": "ఎక్కువ విలువలు డీహైడ్రేషన్ లేదా ఇతర పరిస్థితుల వల్ల రావచ్చు; వైద్యుడితో సరిచూసుకోండి."
+      },
+      "sourceName": "MedlinePlus — Hemoglobin Test",
+      "sourceUrl": "https://medlineplus.gov/lab-tests/hemoglobin-test/"
+    },
+    {
+      "id": "wbc",
+      "name": { "en": "White Blood Cell Count (WBC / TLC)", "te": "తెల్ల రక్త కణాల సంఖ్య (WBC / TLC)" },
+      "aliases": ["total leukocyte count", "white blood cell", "tlc", "wbc"],
+      "unit": "cells/µL",
+      "reference": { "low": 4000, "high": 11000, "display": "4,000–11,000 cells/µL (or 4.0–11.0 ×10³/µL)" },
+      "explanation": {
+        "en": "Cells of the immune system that help the body fight infections and inflammation.",
+        "te": "ఇన్ఫెక్షన్లు మరియు వాపులతో పోరాడటానికి శరీరానికి సహాయపడే రోగనిరోధక కణాలు."
+      },
+      "lowNote": {
+        "en": "Lower counts can happen with certain viral infections, medicines, or bone marrow conditions.",
+        "te": "తక్కువ సంఖ్య కొన్ని వైరల్ ఇన్ఫెక్షన్లు లేదా మందుల వల్ల రావచ్చు. వైద్యుడిని సంప్రదించండి."
+      },
+      "highNote": {
+        "en": "Higher counts commonly appear during infections, stress, or inflammation and should be interpreted alongside symptoms.",
+        "te": "ఎక్కువ సంఖ్య ఇన్ఫెక్షన్లు, ఒత్తిడి లేదా వాపు సమయాల్లో కనిపించవచ్చు. లక్షణాలతో కలిపి వైద్యుడు మూల్యాంకనం చేయాలి."
+      },
+      "sourceName": "MedlinePlus — White Blood Count",
+      "sourceUrl": "https://medlineplus.gov/lab-tests/white-blood-count-wbc/"
+    },
+    {
+      "id": "platelets",
+      "name": { "en": "Platelet Count (PLT)", "te": "ప్లేట్‌లెట్ సంఖ్య (PLT)" },
+      "aliases": ["platelet count", "platelets", "plt"],
+      "unit": "/µL",
+      "reference": { "low": 150000, "high": 450000, "display": "150,000–450,000 /µL (or 1.5–4.5 lakhs/µL)" },
+      "explanation": {
+        "en": "Tiny blood cells that help blood clot and stop bleeding after an injury.",
+        "te": "గాయమైన తర్వాత రక్తం గడ్డకట్టి రక్తస్రావం ఆగడానికి సహాయపడే చిన్న రక్త కణాలు."
+      },
+      "lowNote": {
+        "en": "Low platelets can occur with viral illnesses such as dengue or other causes. Very low counts or bleeding signs require urgent medical evaluation.",
+        "te": "డెంగ్యూ వంటి వైరల్ జ్వరాలు లేదా ఇతర కారణాల వల్ల ప్లేట్‌లెట్లు తగ్గవచ్చు. చాలా తక్కువగా ఉంటే లేదా రక్తస్రావ లక్షణాలు ఉంటే వెంటనే వైద్యుడిని కలవండి."
+      },
+      "highNote": {
+        "en": "Higher counts can occur during recovery from infection, inflammation, or iron deficiency.",
+        "te": "ఇన్ఫెక్షన్ తర్వాత, వాపు లేదా ఐరన్ లోపం వల్ల ప్లేట్‌లెట్లు పెరగవచ్చు."
+      },
+      "sourceName": "MedlinePlus — Platelet Tests",
+      "sourceUrl": "https://medlineplus.gov/lab-tests/platelet-tests/"
+    },
+    {
+      "id": "rbc",
+      "name": { "en": "Red Blood Cell Count (RBC)", "te": "ఎర్ర రక్త కణాల సంఖ్య (RBC)" },
+      "aliases": ["red blood cell count", "red blood cells", "rbc"],
+      "unit": "million/µL",
+      "reference": { "low": 4.2, "high": 6.1, "display": "4.2–6.1 million/µL (general adult)" },
+      "explanation": {
+        "en": "Counts the red blood cells that transport oxygen throughout the body.",
+        "te": "శరీరమంతా ఆక్సిజన్‌ను తీసుకెళ్లే ఎర్ర రక్త కణాల సంఖ్యను కొలుస్తుంది."
+      },
+      "lowNote": {
+        "en": "Low RBC values are often reviewed together with hemoglobin to check for possible anemia.",
+        "te": "రక్తహీనతను తనిఖీ చేయడానికి తక్కువ RBC విలువలను హీమోగ్లోబిన్‌తో కలిపి వైద్యులు పరిశీలిస్తారు."
+      },
+      "highNote": {
+        "en": "High RBC counts can be linked to dehydration, smoking, or high altitude.",
+        "te": "డీహైడ్రేషన్ లేదా ఇతర కారణాల వల్ల RBC విలువ ఎక్కువగా రావచ్చు."
+      },
+      "sourceName": "MedlinePlus — Red Blood Cell Count",
+      "sourceUrl": "https://medlineplus.gov/lab-tests/red-blood-cell-rbc-count/"
+    },
+    {
+      "id": "fasting-glucose",
+      "name": { "en": "Fasting Blood Glucose (FBS)", "te": "ఉపవాస రక్త చక్కెర (FBS)" },
+      "aliases": ["fasting blood glucose", "fasting blood sugar", "fasting glucose", "fbs", "fbg"],
+      "unit": "mg/dL",
+      "reference": { "low": 70, "high": 99, "display": "70–99 mg/dL (typical fasting reference)" },
+      "explanation": {
+        "en": "Measures the amount of sugar (glucose) in your blood after fasting overnight (usually 8–12 hours).",
+        "te": "రాత్రిపూట ఉపవాసం (సాధారణంగా 8–12 గంటలు) తర్వాత రక్తంలో ఉండే చక్కెర స్థాయిని కొలుస్తుంది."
+      },
+      "lowNote": {
+        "en": "Below-range fasting sugar (low glucose) should be discussed promptly with a doctor, especially if you feel dizzy, sweaty, or shaky.",
+        "te": "తక్కువ చక్కెర స్థాయి ఉన్నప్పుడు తలతిరగడం లేదా చెమటలు రావడం వంటివి ఉంటే వెంటనే వైద్యుడిని సంప్రదించండి."
+      },
+      "highNote": {
+        "en": "Values above 99 mg/dL are often flagged for follow-up testing by a doctor to evaluate blood sugar regulation.",
+        "te": "99 mg/dL కంటే ఎక్కువ విలువలు వచ్చినప్పుడు తదుపరి పరీక్షల కోసం వైద్యుడితో చర్చించండి."
+      },
+      "sourceName": "MedlinePlus — Blood Glucose Test",
+      "sourceUrl": "https://medlineplus.gov/lab-tests/blood-glucose-test/"
+    },
+    {
+      "id": "ppbs",
+      "name": { "en": "Post-Prandial Blood Sugar (PPBS)", "te": "భోజనం తర్వాత రక్త చక్కెర (PPBS)" },
+      "aliases": ["post prandial blood sugar", "post-prandial", "ppbs", "pp glucose"],
+      "unit": "mg/dL",
+      "reference": { "low": 70, "high": 140, "display": "Below 140 mg/dL (2 hours after meal, general adult)" },
+      "explanation": {
+        "en": "Measures blood sugar 2 hours after starting a meal to see how your body processes food.",
+        "te": "భోజనం తర్వాత 2 గంటలకు శరీరం చక్కెరను ఎలా నియంత్రిస్తుందో చూడటానికి చేసే పరీక్ష."
+      },
+      "lowNote": {
+        "en": "Unusually low values should be reviewed with a doctor, especially alongside symptoms.",
+        "te": "చాలా తక్కువ విలువలు ఉంటే వైద్యుడిని సంప్రదించండి."
+      },
+      "highNote": {
+        "en": "Above-range post-meal values should be discussed with a doctor along with fasting sugar and HbA1c.",
+        "te": "ఎక్కువ విలువలు వస్తే FBS మరియు HbA1c తో కలిపి వైద్యుడితో చర్చించండి."
+      },
+      "sourceName": "MedlinePlus — Blood Glucose Test",
+      "sourceUrl": "https://medlineplus.gov/lab-tests/blood-glucose-test/"
+    },
+    {
+      "id": "hba1c",
+      "name": { "en": "HbA1c (Glycated Hemoglobin)", "te": "HbA1c (3 నెలల సగటు చక్కెర)" },
+      "aliases": ["hba1c", "a1c", "glycated hemoglobin", "glycosylated hemoglobin"],
+      "unit": "%",
+      "reference": { "low": 4.0, "high": 5.6, "display": "Below 5.7% (general reference; targets vary by person)" },
+      "explanation": {
+        "en": "Estimates your average blood sugar level over the past 2 to 3 months.",
+        "te": "గత 2 నుండి 3 నెలల మీ సగటు రక్త చక్కెర స్థాయిని అంచనా వేస్తుంది."
+      },
+      "lowNote": {
+        "en": "Lower-than-expected values may reflect certain red blood cell conditions or lab variation.",
+        "te": "తక్కువ విలువలు కొన్ని రక్త కణాల స్థితి లేదా ల్యాబ్ వ్యత్యాసాల వల్ల రావచ్చు."
+      },
+      "highNote": {
+        "en": "Higher values indicate higher average blood sugar over recent months. Only a doctor can interpret what this means for you.",
+        "te": "ఎక్కువ విలువలు గత కొన్ని నెలలుగా సగటు చక్కెర ఎక్కువగా ఉందని సూచిస్తాయి. దీని అర్థం గురించి వైద్యుడిని సంప్రదించండి."
+      },
+      "sourceName": "MedlinePlus — Hemoglobin A1c Test",
+      "sourceUrl": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/"
+    },
+    {
+      "id": "total-cholesterol",
+      "name": { "en": "Total Cholesterol", "te": "మొత్తం కొలెస్ట్రాల్" },
+      "aliases": ["total cholesterol", "cholesterol, total", "cholesterol total"],
+      "unit": "mg/dL",
+      "reference": { "low": 100, "high": 199, "display": "Desirable: below 200 mg/dL" },
+      "explanation": {
+        "en": "Measures the total amount of cholesterol (a waxy fat-like substance) in your blood.",
+        "te": "రక్తంలో ఉండే మొత్తం కొలెస్ట్రాల్ (కొవ్వు లాంటి పదార్థం) పరిమాణాన్ని కొలుస్తుంది."
+      },
+      "lowNote": {
+        "en": "Very low values are uncommon and can be reviewed with a doctor if accompanied by other findings.",
+        "te": "చాలా తక్కువ విలువలు అరుదు; అవసరమైతే వైద్యుడితో చర్చించండి."
+      },
+      "highNote": {
+        "en": "Values of 200 mg/dL or above are best reviewed with a doctor alongside HDL, LDL, and overall heart-health factors.",
+        "te": "200 mg/dL లేదా అంతకంటే ఎక్కువ విలువలను HDL, LDL మరియు గుండె ఆరోగ్యంతో కలిపి వైద్యుడు పరిశీలించాలి."
+      },
+      "sourceName": "MedlinePlus — Cholesterol Levels",
+      "sourceUrl": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+    },
+    {
+      "id": "hdl",
+      "name": { "en": "HDL Cholesterol", "te": "HDL కొలెస్ట్రాల్ (మంచి కొలెస్ట్రాల్)" },
+      "aliases": ["hdl cholesterol", "hdl-c", "hdl"],
+      "unit": "mg/dL",
+      "reference": { "low": 40, "high": 100, "display": "40 mg/dL or higher (higher is often protective)" },
+      "explanation": {
+        "en": "Often called 'good' cholesterol because it helps remove extra cholesterol from the bloodstream.",
+        "te": "రక్తం నుండి అదనపు కొలెస్ట్రాల్‌ను తొలగించడంలో సహాయపడే 'మంచి' కొలెస్ట్రాల్."
+      },
+      "lowNote": {
+        "en": "Lower HDL values may be discussed with a doctor alongside lifestyle and other lipid values.",
+        "te": "తక్కువ HDL విలువల గురించి జీవనశైలి మరియు ఇతర కొలెస్ట్రాల్ విలువలతో కలిపి వైద్యుడిని అడగండి."
+      },
+      "highNote": {
+        "en": "Higher HDL is generally favorable, though very high values can still be mentioned to a doctor.",
+        "te": "ఎక్కువ HDL సాధారణంగా మంచిదే; సందేహం ఉంటే వైద్యుడిని అడగండి."
+      },
+      "sourceName": "MedlinePlus — Cholesterol Levels",
+      "sourceUrl": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+    },
+    {
+      "id": "ldl",
+      "name": { "en": "LDL Cholesterol", "te": "LDL కొలెస్ట్రాల్" },
+      "aliases": ["ldl cholesterol", "ldl-c", "ldl"],
+      "unit": "mg/dL",
+      "reference": { "low": 0, "high": 100, "display": "Optimal: below 100 mg/dL (targets depend on health history)" },
+      "explanation": {
+        "en": "Often called 'bad' cholesterol; high levels over time can contribute to artery buildup.",
+        "te": "ఎక్కువ కాలం అధిక స్థాయిలో ఉంటే రక్తనాళాల్లో కొవ్వు పేరుకుపోవడానికి దోహదపడే కొలెస్ట్రాల్."
+      },
+      "lowNote": {
+        "en": "Low LDL is typically not a concern, but review with your doctor if you take medications.",
+        "te": "తక్కువ LDL సాధారణంగా ఆందోళన కలిగించదు; మందులు వాడుతుంటే వైద్యుడిని అడగండి."
+      },
+      "highNote": {
+        "en": "Higher LDL should be reviewed with a doctor to assess overall cardiovascular risk.",
+        "te": "ఎక్కువ LDL ఉన్నప్పుడు గుండె ఆరోగ్య అంచనా కోసం వైద్యుడిని సంప్రదించండి."
+      },
+      "sourceName": "MedlinePlus — Cholesterol Levels",
+      "sourceUrl": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+    },
+    {
+      "id": "triglycerides",
+      "name": { "en": "Triglycerides", "te": "ట్రైగ్లిజరైడ్స్" },
+      "aliases": ["triglycerides", "triglyceride", "tgl"],
+      "unit": "mg/dL",
+      "reference": { "low": 0, "high": 149, "display": "Below 150 mg/dL (fasting)" },
+      "explanation": {
+        "en": "A type of fat in the blood that stores unused energy from food.",
+        "te": "ఆహారం నుండి వచ్చిన అదనపు శక్తిని నిల్వ చేసే రక్తంలోని కొవ్వు పదార్థం."
+      },
+      "lowNote": {
+        "en": "Low values are generally fine unless accompanied by nutritional concerns.",
+        "te": "తక్కువ విలువలు సాధారణంగా పర్వాలేదు."
+      },
+      "highNote": {
+        "en": "Elevated triglycerides can be influenced by recent meals, sugar intake, or other factors — ask a doctor to interpret.",
+        "te": "ఇటీవలి భోజనం లేదా చక్కెర వినియోగం వల్ల కూడా ఇవి పెరగవచ్చు; వైద్యుడితో చర్చించండి."
+      },
+      "sourceName": "MedlinePlus — Triglycerides Test",
+      "sourceUrl": "https://medlineplus.gov/lab-tests/triglycerides-test/"
+    },
+    {
+      "id": "creatinine",
+      "name": { "en": "Serum Creatinine", "te": "సీరం క్రియాటినిన్" },
+      "aliases": ["serum creatinine", "creatinine"],
+      "unit": "mg/dL",
+      "reference": { "low": 0.6, "high": 1.3, "display": "0.6–1.3 mg/dL (general adult; varies by muscle mass & sex)" },
+      "explanation": {
+        "en": "A waste product from muscles filtered by the kidneys; commonly used to check kidney function.",
+        "te": "మూత్రపిండాల ద్వారా వడపోయబడే కండరాల వ్యర్థ పదార్థం; మూత్రపిండాల పనితీరును తనిఖీ చేయడానికి ఉపయోగిస్తారు."
+      },
+      "lowNote": {
+        "en": "Slightly lower creatinine can occur with lower muscle mass and is often harmless.",
+        "te": "తక్కువ కండర ద్రవ్యరాశి ఉన్నవారిలో కొంచెం తక్కువగా ఉండవచ్చు."
+      },
+      "highNote": {
+        "en": "Higher creatinine can be caused by dehydration or kidney strain and should be evaluated by a doctor.",
+        "te": "డీహైడ్రేషన్ లేదా మూత్రపిండాల ఒత్తిడి వల్ల ఎక్కువగా రావచ్చు; వైద్యుడిని సంప్రదించండి."
+      },
+      "sourceName": "MedlinePlus — Creatinine Test",
+      "sourceUrl": "https://medlineplus.gov/lab-tests/creatinine-test/"
+    },
+    {
+      "id": "tsh",
+      "name": { "en": "Thyroid Stimulating Hormone (TSH)", "te": "థైరాయిడ్ స్టిమ్యులేటింగ్ హార్మోన్ (TSH)" },
+      "aliases": ["thyroid stimulating hormone", "tsh"],
+      "unit": "mIU/L",
+      "reference": { "low": 0.4, "high": 4.5, "display": "0.4–4.5 mIU/L (varies by lab & pregnancy)" },
+      "explanation": {
+        "en": "A hormone from the pituitary gland that signals how actively the thyroid gland should work.",
+        "te": "థైరాయిడ్ గ్రంథి ఎంత చురుగ్గా పనిచేయాలో నియంత్రించే హార్మోన్."
+      },
+      "lowNote": {
+        "en": "Low TSH may be associated with an overactive thyroid; a doctor will usually review T3/T4 as well.",
+        "te": "తక్కువ TSH అధిక థైరాయిడ్ పనితీరుకు సంబంధించి ఉండవచ్చు; T3/T4 తో కలిపి వైద్యుడు పరిశీలించాలి."
+      },
+      "highNote": {
+        "en": "High TSH may be associated with an underactive thyroid; follow up with a doctor before making any changes.",
+        "te": "ఎక్కువ TSH తక్కువ థైరాయిడ్ పనితీరుకు సంబంధించి ఉండవచ్చు; వైద్యుడిని సంప్రదించండి."
+      },
+      "sourceName": "MedlinePlus — TSH Test",
+      "sourceUrl": "https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/"
+    },
+    {
+      "id": "alt",
+      "name": { "en": "ALT / SGPT", "te": "ALT / SGPT (కాలేయ పరీక్ష)" },
+      "aliases": ["sgpt", "alt / sgpt", "alanine aminotransferase", "alt"],
+      "unit": "U/L",
+      "reference": { "low": 7, "high": 56, "display": "7–56 U/L (general adult; varies by lab)" },
+      "explanation": {
+        "en": "A liver enzyme checked to monitor general liver health.",
+        "te": "కాలేయ ఆరోగ్యాన్ని పర్యవేక్షించడానికి చూసే ఒక ఎంజైమ్."
+      },
+      "lowNote": {
+        "en": "Slightly low values are usually not a concern.",
+        "te": "కొంచెం తక్కువ విలువలు సాధారణంగా ఆందోళన కలిగించవు."
+      },
+      "highNote": {
+        "en": "Elevated ALT/SGPT can happen from infections, fatty liver, alcohol, or medicines — discuss with a doctor.",
+        "te": "ఇన్ఫెక్షన్లు, ఫ్యాటీ లివర్ లేదా మందుల వల్ల SGPT పెరగవచ్చు; వైద్యుడితో చర్చించండి."
+      },
+      "sourceName": "MedlinePlus — ALT Blood Test",
+      "sourceUrl": "https://medlineplus.gov/lab-tests/alt-blood-test/"
+    },
+    {
+      "id": "ast",
+      "name": { "en": "AST / SGOT", "te": "AST / SGOT (కాలేయ పరీక్ష)" },
+      "aliases": ["sgot", "ast / sgot", "aspartate aminotransferase", "ast"],
+      "unit": "U/L",
+      "reference": { "low": 8, "high": 45, "display": "8–45 U/L (general adult; varies by lab)" },
+      "explanation": {
+        "en": "An enzyme found in the liver and muscles, often checked together with ALT/SGPT.",
+        "te": "కాలేయం మరియు కండరాలలో ఉండే ఎంజైమ్; తరచుగా ALT/SGPT తో కలిపి పరీక్షిస్తారు."
+      },
+      "lowNote": {
+        "en": "Slightly low values are usually not a concern.",
+        "te": "కొంచెం తక్కువ విలువలు సాధారణంగా ఆందోళన కలిగించవు."
+      },
+      "highNote": {
+        "en": "Higher AST/SGOT can be linked to liver stress, recent heavy exercise, or medicines — review with a doctor.",
+        "te": "కాలేయ ఒత్తిడి, భారీ వ్యాయామం లేదా మందుల వల్ల ఇది పెరగవచ్చు; వైద్యుడితో సరిచూసుకోండి."
+      },
+      "sourceName": "MedlinePlus — AST Test",
+      "sourceUrl": "https://medlineplus.gov/lab-tests/ast-test/"
+    }
+  ]
+}

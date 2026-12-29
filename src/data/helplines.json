@@ -1,0 +1,258 @@
+{
+  "lastVerified": "2026-12-29",
+  "note": "Official Government of India and state healthcare/emergency helplines. Always check official portals for regional updates or service changes.",
+  "helplines": [
+    {
+      "id": "erss-112",
+      "number": "112",
+      "altNumbers": [],
+      "category": "emergency",
+      "coverage": "National (India)",
+      "coverageTe": "జాతీయం (భారతదేశం)",
+      "availability": "24x7 · Toll-free",
+      "availabilityTe": "24x7 · ఉచిత కాల్",
+      "name": {
+        "en": "National Emergency Number (ERSS)",
+        "te": "జాతీయ అత్యవసర నంబర్ (ERSS)"
+      },
+      "description": {
+        "en": "Unified pan-India emergency response for Police, Fire, and Ambulance/Medical emergencies. On smartphones, pressing the power button 3 times can trigger SOS.",
+        "te": "పోలీస్, అగ్నిమాపక మరియు అంబులెన్స్/వైద్య అత్యవసర పరిస్థితులకు ఒకే జాతీయ నంబర్. స్మార్ట్‌ఫోన్‌లో పవర్ బటన్‌ను 3 సార్లు నొక్కితే SOS పంపవచ్చు."
+      },
+      "sourceName": "Vikaspedia / ERSS India",
+      "sourceUrl": "https://www.mohfw.gov.in",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ambulance-108",
+      "number": "108",
+      "altNumbers": [],
+      "category": "emergency",
+      "coverage": "National (State-operated)",
+      "coverageTe": "జాతీయం (రాష్ట్ర నిర్వహణ)",
+      "availability": "24x7 · Toll-free",
+      "availabilityTe": "24x7 · ఉచిత కాల్",
+      "name": {
+        "en": "Emergency Ambulance & Medical Response",
+        "te": "అత్యవసర అంబులెన్స్ & వైద్య సేవ"
+      },
+      "description": {
+        "en": "Free emergency ambulance dispatch for accidents, severe illness, pregnancy emergencies, and disasters across Andhra Pradesh, Telangana, and many Indian states.",
+        "te": "ప్రమాదాలు, తీవ్రమైన అనారోగ్యం, ప్రసవ అత్యవసర పరిస్థితులు మరియు విపత్తుల సమయంలో ఉచిత అత్యవసర అంబులెన్స్ సేవ (ఆంధ్రప్రదేశ్, తెలంగాణ మరియు అనేక రాష్ట్రాల్లో)."
+      },
+      "sourceName": "UMANG / National Health Mission",
+      "sourceUrl": "https://web.umang.gov.in",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "health-104",
+      "number": "104",
+      "altNumbers": [],
+      "category": "health",
+      "coverage": "National (State-operated)",
+      "coverageTe": "జాతీయం (రాష్ట్ర నిర్వహణ)",
+      "availability": "Toll-free",
+      "availabilityTe": "ఉచిత కాల్",
+      "name": {
+        "en": "Health Information & Medical Advice Helpline",
+        "te": "ఆరోగ్య సమాచారం & వైద్య సలహా హెల్ప్‌లైన్"
+      },
+      "description": {
+        "en": "Provides general medical advice, public health service information, and a channel for healthcare-related queries or grievances in participating states.",
+        "te": "సాధారణ వైద్య సలహాలు, ప్రభుత్వ ఆరోగ్య సేవల సమాచారం మరియు ఆరోగ్య సేవలకు సంబంధించిన ప్రశ్నలు లేదా ఫిర్యాదుల కోసం ఉపయోగించవచ్చు."
+      },
+      "sourceName": "UMANG / MoHFW",
+      "sourceUrl": "https://www.mohfw.gov.in",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "mohfw-1075",
+      "number": "1075",
+      "altNumbers": [],
+      "category": "health",
+      "coverage": "National (India)",
+      "coverageTe": "జాతీయం (భారతదేశం)",
+      "availability": "Toll-free",
+      "availabilityTe": "ఉచిత కాల్",
+      "name": {
+        "en": "MoHFW National Public Health Helpline",
+        "te": "MoHFW జాతీయ ప్రజారోగ్య హెల్ప్‌లైన్"
+      },
+      "description": {
+        "en": "Central helpline from the Ministry of Health and Family Welfare for public health advisories and official guidance.",
+        "te": "ప్రజారోగ్య సూచనలు మరియు అధికారిక మార్గదర్శకాల కోసం కేంద్ర ఆరోగ్య మరియు కుటుంబ సంక్షేమ మంత్రిత్వ శాఖ హెల్ప్‌లైన్."
+      },
+      "sourceName": "Ministry of Health & Family Welfare (MoHFW)",
+      "sourceUrl": "https://www.mohfw.gov.in",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "telemanas-14416",
+      "number": "14416",
+      "altNumbers": ["1800-891-4416"],
+      "category": "mental-health",
+      "coverage": "National (India)",
+      "coverageTe": "జాతీయం (భారతదేశం)",
+      "availability": "24x7 · Toll-free",
+      "availabilityTe": "24x7 · ఉచిత కాల్",
+      "name": {
+        "en": "Tele-MANAS Mental Health Helpline",
+        "te": "టెలి-మానస్ మానసిక ఆరోగ్య హెల్ప్‌లైన్"
+      },
+      "description": {
+        "en": "Free, confidential 24/7 tele-mental health counselling and psychological support from MoHFW in multiple Indian languages including Telugu and English.",
+        "te": "తెలుగు మరియు ఇంగ్లీష్‌తో సహా అనేక భాషల్లో 24/7 ఉచిత, గోప్యమైన మానసిక ఆరోగ్య కౌన్సెలింగ్ మరియు సహాయం."
+      },
+      "sourceName": "Tele-MANAS (MoHFW)",
+      "sourceUrl": "https://telemanas.mohfw.gov.in",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "kiran-mental-health",
+      "number": "1800-599-0019",
+      "altNumbers": [],
+      "category": "mental-health",
+      "coverage": "National (India)",
+      "coverageTe": "జాతీయం (భారతదేశం)",
+      "availability": "24x7 · Toll-free",
+      "availabilityTe": "24x7 · ఉచిత కాల్",
+      "name": {
+        "en": "KIRAN Mental Health Support Line",
+        "te": "కిరణ్ మానసిక ఆరోగ్య సహాయక లైన్"
+      },
+      "description": {
+        "en": "Psychological first aid, early screening, and mental health rehabilitation support (integrated with the Tele-MANAS framework).",
+        "te": "మానసిక ప్రథమ చికిత్స, ప్రాథమిక పరీక్ష మరియు మానసిక ఆరోగ్య పునరావాస సహాయం (టెలి-మానస్ నెట్‌వర్క్‌తో అనుసంధానించబడింది)."
+      },
+      "sourceName": "MoHFW / Vikaspedia",
+      "sourceUrl": "https://telemanas.mohfw.gov.in",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "poison-aiims",
+      "number": "1800-116-117",
+      "altNumbers": [],
+      "category": "poison",
+      "coverage": "National (India)",
+      "coverageTe": "జాతీయం (భారతదేశం)",
+      "availability": "24x7 · Toll-free",
+      "availabilityTe": "24x7 · ఉచిత కాల్",
+      "name": {
+        "en": "National Poisons Information Centre (AIIMS New Delhi)",
+        "te": "జాతీయ విష సమాచార కేంద్రం (AIIMS న్యూఢిల్లీ)"
+      },
+      "description": {
+        "en": "Round-the-clock guidance for suspected poisoning, chemical exposure, or accidental ingestion. For life-threatening emergencies, call 112 or 108 immediately.",
+        "te": "విషప్రయోగం, రసాయన తాకిడి లేదా ప్రమాదవశాత్తు మింగిన సందర్భాల్లో 24/7 మార్గదర్శనం. ప్రాణాపాయ పరిస్థితిలో వెంటనే 112 లేదా 108 కు కాల్ చేయండి."
+      },
+      "sourceName": "AIIMS New Delhi (NPIC)",
+      "sourceUrl": "https://www.aiims.edu",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "poison-cmc",
+      "number": "1800-425-1213",
+      "altNumbers": [],
+      "category": "poison",
+      "coverage": "National (India)",
+      "coverageTe": "జాతీయం (భారతదేశం)",
+      "availability": "24x7 · Toll-free",
+      "availabilityTe": "24x7 · ఉచిత కాల్",
+      "name": {
+        "en": "Poisons Control Centre (CMC Vellore)",
+        "te": "విష నియంత్రణ కేంద్రం (CMC వెల్లూరు)"
+      },
+      "description": {
+        "en": "Emergency information regarding poisonings, venomous bites, and chemical exposures for healthcare providers and the public.",
+        "te": "విషపూరిత కాట్లు, రసాయన ప్రమాదాలు మరియు విషప్రయోగాలపై అత్యవసర సమాచార సేవ."
+      },
+      "sourceName": "CMC Vellore Poison Control Centre",
+      "sourceUrl": "https://www.poisoncontrol-cmcvellore.org",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "childline-1098",
+      "number": "1098",
+      "altNumbers": [],
+      "category": "women-child",
+      "coverage": "National (India)",
+      "coverageTe": "జాతీయం (భారతదేశం)",
+      "availability": "24x7 · Toll-free",
+      "availabilityTe": "24x7 · ఉచిత కాల్",
+      "name": {
+        "en": "Childline (Child Helpline)",
+        "te": "చైల్డ్‌లైన్ (పిల్లల హెల్ప్‌లైన్)"
+      },
+      "description": {
+        "en": "Emergency outreach and protection service for children in distress, medical need, or requiring immediate care and protection.",
+        "te": "కష్టాల్లో ఉన్న, వైద్య అవసరం లేదా తక్షణ రక్షణ అవసరమైన పిల్లల కోసం అత్యవసర సహాయక సేవ."
+      },
+      "sourceName": "Government of India / Emergency Services",
+      "sourceUrl": "https://www.mohfw.gov.in",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "women-181",
+      "number": "181",
+      "altNumbers": [],
+      "category": "women-child",
+      "coverage": "National (India)",
+      "coverageTe": "జాతీయం (భారతదేశం)",
+      "availability": "24x7 · Toll-free",
+      "availabilityTe": "24x7 · ఉచిత కాల్",
+      "name": {
+        "en": "Women Helpline",
+        "te": "మహిళా హెల్ప్‌లైన్"
+      },
+      "description": {
+        "en": "24/7 crisis response, support, and referral service for women facing violence, abuse, or emergency distress.",
+        "te": "హింస, వేధింపులు లేదా అత్యవసర ఇబ్బందులు ఎదుర్కొంటున్న మహిళలకు 24/7 సహాయక మరియు సూచన సేవ."
+      },
+      "sourceName": "Government of India / Emergency Services",
+      "sourceUrl": "https://www.mohfw.gov.in",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ap-health-104",
+      "number": "104",
+      "altNumbers": ["108"],
+      "category": "state",
+      "coverage": "Andhra Pradesh",
+      "coverageTe": "ఆంధ్రప్రదేశ్",
+      "availability": "Toll-free",
+      "availabilityTe": "ఉచిత కాల్",
+      "name": {
+        "en": "Andhra Pradesh Health Services (104 / 108)",
+        "te": "ఆంధ్రప్రదేశ్ ఆరోగ్య సేవలు (104 / 108)"
+      },
+      "description": {
+        "en": "Official AP Health, Medical & Family Welfare services: dial 104 for health advice and mobile medical units, or 108 for emergency ambulance response.",
+        "te": "ఆంధ్రప్రదేశ్ ఆరోగ్య, వైద్య & కుటుంబ సంక్షేమ సేవలు: ఆరోగ్య సలహా కోసం 104 కు, అత్యవసర అంబులెన్స్ కోసం 108 కు కాల్ చేయండి."
+      },
+      "sourceName": "AP Dept. of Health, Medical & Family Welfare",
+      "sourceUrl": "https://hmfw.ap.gov.in",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tg-health-104",
+      "number": "104",
+      "altNumbers": ["108"],
+      "category": "state",
+      "coverage": "Telangana",
+      "coverageTe": "తెలంగాణ",
+      "availability": "Toll-free",
+      "availabilityTe": "ఉచిత కాల్",
+      "name": {
+        "en": "Telangana Health Services (104 / 108)",
+        "te": "తెలంగాణ ఆరోగ్య సేవలు (104 / 108)"
+      },
+      "description": {
+        "en": "Official Telangana Health, Medical & Family Welfare services: dial 104 for health information and advice, or 108 for emergency ambulance response.",
+        "te": "తెలంగాణ ఆరోగ్య, వైద్య & కుటుంబ సంక్షేమ సేవలు: ఆరోగ్య సమాచారం కోసం 104 కు, అత్యవసర అంబులెన్స్ కోసం 108 కు కాల్ చేయండి."
+      },
+      "sourceName": "Telangana Dept. of Health, Medical & Family Welfare",
+      "sourceUrl": "https://health.telangana.gov.in",
+      "lastVerified": "2026-12-29"
+    }
+  ]
+}

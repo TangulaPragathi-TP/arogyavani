@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voice Assistant — AROGYAVANI</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="skipToMain">Skip to main content</a>
+
+    <div class="emergency-bar" role="region" aria-label="Emergency helpline numbers">
+      <div class="container emergency-bar__inner">
+        <span data-i18n="emergencyPrefix">Medical emergency?</span>
+        <div class="emergency-bar__links">
+          <a href="tel:108" data-i18n="emergencyAmbulance">Call 108 (Ambulance)</a>
+          <a href="tel:112" data-i18n="emergencyNational">Call 112 (Emergency)</a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/index.html">
+          <span class="brand__mark" aria-hidden="true">A</span>
+          <span class="brand__text">
+            <span class="brand__name">AROGYAVANI</span>
+            <span class="brand__sub" data-i18n="brandSub">Team VORTEX · AG077</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="/index.html" data-i18n="navHome">Home</a></li>
+            <li><a class="nav-link" href="/assistant.html" aria-current="page" data-i18n="navAssistant">Voice Assistant</a></li>
+            <li><a class="nav-link" href="/locator.html" data-i18n="navLocator">Hospital Locator</a></li>
+            <li><a class="nav-link" href="/reports.html" data-i18n="navReports">Medical Reports</a></li>
+            <li><a class="nav-link" href="/helplines.html" data-i18n="navHelplines">Helplines</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-controls">
+          <div class="lang-switch" role="group" aria-label="Language selection">
+            <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="te" aria-pressed="false">తెలుగు</button>
+          </div>
+          <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-i18n="menuBtn">Menu</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-banner">
+        <div class="container">
+          <span class="badge badge--active" data-i18n="assistantActiveBadge">Voice &amp; Text Active · Stages 4–5</span>
+          <h1 data-i18n="assistantPageTitle">Voice &amp; Text Healthcare Assistant</h1>
+          <p data-i18n="assistantPageDesc">
+            Ask general healthcare questions in Telugu or English with safety checks and reliable source citations.
+          </p>
+        </div>
+      </section>
+
+      <div class="container section">
+        <div id="ai-status-banner" class="notice" aria-live="polite">
+          <span data-i18n="statusLoading">Checking backend status…</span>
+        </div>
+
+        <div class="notice notice--warning mt-1">
+          <strong data-i18n="safetyTitle">Important Healthcare Safety Notice</strong>
+          <span data-i18n="safetyBody">
+            AROGYAVANI provides general healthcare information only. It does NOT diagnose diseases, prescribe medicines, or recommend changing dosages. Always consult a qualified doctor for medical decisions. Conversations are not saved by default.
+          </span>
+        </div>
+
+        <section class="assistant-box mt-2" aria-label="Healthcare information chat">
+          <div class="assistant-box__header">
+            <strong data-i18n="assistantPrivacyBadge">Privacy: Not saved by default (in-memory only)</strong>
+            <div class="assistant-header-controls">
+              <label class="toggle-inline" for="auto-read-toggle">
+                <input type="checkbox" id="auto-read-toggle" />
+                <span data-i18n="voiceAutoReadLabel">Read replies aloud</span>
+              </label>
+              <button type="button" class="btn btn--secondary btn--sm" id="assistant-clear" data-i18n="assistantClearBtn">
+                Clear chat
+              </button>
+            </div>
+          </div>
+
+          <div class="voice-status-bar" id="voice-status-bar" aria-live="polite"></div>
+
+          <div class="chat-thread" id="chat-thread" aria-live="polite">
+            <p class="muted" id="chat-empty" data-i18n="chatEmptyState">
+              Ask a general health question below or pick a starter topic. Messages disappear when you clear chat or refresh.
+            </p>
+          </div>
+
+          <div class="quick-prompts-wrap">
+            <div class="quick-prompts__label" data-i18n="assistantQuickLabel">Example topics:</div>
+            <div class="filter-chips" id="quick-prompts"></div>
+          </div>
+
+          <form id="assistant-form" class="assistant-form">
+            <label class="sr-only" for="assistant-input" data-i18n="assistantInputLabel">Your healthcare question</label>
+            <textarea
+              id="assistant-input"
+              class="input assistant-textarea"
+              rows="3"
+              maxlength="1000"
+              placeholder="Type your general health question in English or Telugu…"
+              required
+            ></textarea>
+            <div class="assistant-form__actions">
+              <button
+                type="button"
+                class="btn btn--secondary btn--mic"
+                id="assistant-mic"
+                aria-pressed="false"
+                data-i18n="voiceMicStartBtn"
+              >
+                Speak
+              </button>
+              <button type="submit" class="btn btn--primary" id="assistant-send" data-i18n="assistantSendBtn">
+                Ask safely
+              </button>
+            </div>
+            <p class="voice-feedback muted" id="voice-feedback" aria-live="polite"></p>
+          </form>
+        </section>
+
+        <p class="mt-2">
+          <a class="btn btn--secondary" href="/index.html" data-i18n="backHome">← Back to Home</a>
+        </p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div data-i18n="footerLine1">AROGYAVANI · Team AG077 (VORTEX) · Zero-budget open healthcare assistant</div>
+        <div data-i18n="footerLine2">Privacy first: No conversation history is stored by default. Only your language choice is remembered in this browser.</div>
+      </div>
+    </footer>
+
+    <script src="/js/i18n.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/voice.js"></script>
+    <script src="/js/nav.js"></script>
+    <script src="/js/assistant.js"></script>
+  </body>
+</html>

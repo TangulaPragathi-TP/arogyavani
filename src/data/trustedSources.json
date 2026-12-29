@@ -1,0 +1,99 @@
+{
+  "lastReviewed": "2026-12-29",
+  "sources": [
+    {
+      "id": "who-health-topics",
+      "name": "World Health Organization (WHO) — Health Topics",
+      "url": "https://www.who.int/health-topics",
+      "description": {
+        "en": "Global evidence-based public health guidance covering infectious diseases, nutrition, maternal care, and prevention.",
+        "te": "వ్యాధుల నివారణ, పోషకాహారం, తల్లి-బిడ్డ సంరక్షణ మరియు ప్రజారోగ్యంపై ప్రపంచ ఆరోగ్య సంస్థ (WHO) అధికారిక మార్గదర్శకాలు."
+      },
+      "keywords": [
+        "general", "fever", "dengue", "malaria", "infection", "virus", "bacteria",
+        "hygiene", "water", "diarrhea", "ors", "dehydration", "nutrition", "vaccine",
+        "vaccination", "immunization", "tb", "tuberculosis", "covid", "flu", "cold",
+        "జ్వరం", "డెంగ్యూ", "మలేరియా", "నీరు", "టీకా", "పోషకాహారం", "ఇన్ఫెక్షన్", "వాంతులు", "విరేచనాలు"
+      ],
+      "lastReviewed": "2026-12-29"
+    },
+    {
+      "id": "mohfw-india",
+      "name": "Ministry of Health & Family Welfare (MoHFW), India",
+      "url": "https://www.mohfw.gov.in",
+      "description": {
+        "en": "Official Government of India portal for public health advisories, programmes, and national health initiatives.",
+        "te": "ప్రజారోగ్య సూచనలు, ప్రభుత్వ ఆరోగ్య కార్యక్రమాలు మరియు జాతీయ మార్గదర్శకాల కోసం భారత ప్రభుత్వ అధికారిక పోర్టల్."
+      },
+      "keywords": [
+        "general", "india", "government", "programme", "scheme", "hospital", "phc",
+        "dengue", "malaria", "fever", "maternal", "pregnancy", "child", "vaccine",
+        "vaccination", "public health", "prevention", "helpline", "104", "108", "1075",
+        "ప్రభుత్వం", "ఆసుపత్రి", "గర్భం", "పిల్లలు", "టీకా", "జ్వరం", "ఆరోగ్యం"
+      ],
+      "lastReviewed": "2026-12-29"
+    },
+    {
+      "id": "icmr-india",
+      "name": "Indian Council of Medical Research (ICMR)",
+      "url": "https://www.icmr.gov.in",
+      "description": {
+        "en": "India's apex biomedical research body publishing dietary guidelines and national clinical research updates.",
+        "te": "భారతదేశపు ప్రముఖ వైద్య పరిశోధన సంస్థ — ఆహార మార్గదర్శకాలు మరియు ప్రజారోగ్య పరిశోధన సమాచారం."
+      },
+      "keywords": [
+        "nutrition", "diet", "food", "diabetes", "sugar", "blood pressure", "hypertension",
+        "heart", "salt", "research", "guideline", "india", "obesity", "anemia",
+        "ఆహారం", "మధుమేహం", "షుగర్", "రక్తపోటు", "బిపి", "గుండె", "రక్తహీనత"
+      ],
+      "lastReviewed": "2026-12-29"
+    },
+    {
+      "id": "medlineplus",
+      "name": "MedlinePlus (U.S. National Library of Medicine)",
+      "url": "https://medlineplus.gov",
+      "description": {
+        "en": "Plain-language, peer-reviewed consumer health information covering conditions, lab tests, and safe self-care.",
+        "te": "ఆరోగ్య సమస్యలు, రక్త పరీక్షలు మరియు సురక్షితమైన ఆరోగ్య సంరక్షణపై సులభంగా అర్థమయ్యే వైద్య సమాచారం."
+      },
+      "keywords": [
+        "general", "blood test", "lab", "report", "hemoglobin", "glucose", "cholesterol",
+        "thyroid", "cbc", "platelets", "urine", "kidney", "liver", "first aid", "allergy",
+        "headache", "cold", "cough", "diabetes", "blood pressure", "ors", "dehydration",
+        "రక్త పరీక్ష", "నివేదిక", "హీమోగ్లోబిన్", "దగ్గు", "జలుబు", "తలనొప్పి", "షుగర్"
+      ],
+      "lastReviewed": "2026-12-29"
+    },
+    {
+      "id": "nhs-conditions",
+      "name": "NHS Health A–Z (UK National Health Service)",
+      "url": "https://www.nhs.uk/conditions/",
+      "description": {
+        "en": "Clinically reviewed, patient-friendly guidance on common health topics, when to seek care, and warning signs.",
+        "te": "సాధారణ ఆరోగ్య సమస్యలు, వైద్యుడిని ఎప్పుడు సంప్రదించాలి మరియు హెచ్చరిక సంకేతాలపై వైద్యపరంగా సమీక్షించిన సమాచారం."
+      },
+      "keywords": [
+        "general", "fever", "cough", "cold", "headache", "stomach", "pain", "burn",
+        "cut", "first aid", "sleep", "stress", "asthma", "allergy", "skin", "rash",
+        "dehydration", "pregnancy", "warning signs", "when to see a doctor",
+        "జ్వరం", "నొప్పి", "దగ్గు", "కాలిన గాయం", "ప్రథమ చికిత్స", "నిద్ర", "చర్మం"
+      ],
+      "lastReviewed": "2026-12-29"
+    },
+    {
+      "id": "telemanas-mohfw",
+      "name": "Tele-MANAS (MoHFW Mental Health Portal)",
+      "url": "https://telemanas.mohfw.gov.in",
+      "description": {
+        "en": "Official 24/7 free, confidential mental health counselling and support portal (dial 14416 or 1800-891-4416).",
+        "te": "ఉచిత, గోప్యమైన 24/7 మానసిక ఆరోగ్య కౌన్సెలింగ్ మరియు సహాయక పోర్టల్ (14416 లేదా 1800-891-4416)."
+      },
+      "keywords": [
+        "mental health", "stress", "anxiety", "depression", "sleep", "sad", "panic",
+        "counselling", "suicide", "self-harm", "overwhelmed", "loneliness",
+        "మానసిక", "ఒత్తిడి", "ఆందోళన", "నిరాశ", "కౌన్సెలింగ్", "ఆత్మహత్య"
+      ],
+      "lastReviewed": "2026-12-29"
+    }
+  ]
+}

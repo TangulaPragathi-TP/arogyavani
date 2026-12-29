@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hospital Locator — AROGYAVANI</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="skipToMain">Skip to main content</a>
+
+    <div class="emergency-bar" role="region" aria-label="Emergency helpline numbers">
+      <div class="container emergency-bar__inner">
+        <span data-i18n="emergencyPrefix">Medical emergency?</span>
+        <div class="emergency-bar__links">
+          <a href="tel:108" data-i18n="emergencyAmbulance">Call 108 (Ambulance)</a>
+          <a href="tel:112" data-i18n="emergencyNational">Call 112 (Emergency)</a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/index.html">
+          <span class="brand__mark" aria-hidden="true">A</span>
+          <span class="brand__text">
+            <span class="brand__name">AROGYAVANI</span>
+            <span class="brand__sub" data-i18n="brandSub">Team VORTEX · AG077</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="/index.html" data-i18n="navHome">Home</a></li>
+            <li><a class="nav-link" href="/assistant.html" data-i18n="navAssistant">Voice Assistant</a></li>
+            <li><a class="nav-link" href="/locator.html" aria-current="page" data-i18n="navLocator">Hospital Locator</a></li>
+            <li><a class="nav-link" href="/reports.html" data-i18n="navReports">Medical Reports</a></li>
+            <li><a class="nav-link" href="/helplines.html" data-i18n="navHelplines">Helplines</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-controls">
+          <div class="lang-switch" role="group" aria-label="Language selection">
+            <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="te" aria-pressed="false">తెలుగు</button>
+          </div>
+          <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-i18n="menuBtn">Menu</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-banner">
+        <div class="container">
+          <span class="badge badge--active" data-i18n="locatorActiveBadge">OpenStreetMap Live · Stage 7</span>
+          <h1 data-i18n="locatorPageTitle">Government Hospital &amp; PHC Locator</h1>
+          <p data-i18n="locatorPageDesc">
+            Locate nearby government hospitals and Primary Health Centres using OpenStreetMap.
+          </p>
+        </div>
+      </section>
+
+      <div class="container section">
+        <div class="notice notice--warning">
+          <strong data-i18n="locatorHonestyTitle">Real OpenStreetMap Data (No Invented Details)</strong>
+          <span data-i18n="locatorHonestyBody">
+            Facilities come directly from OpenStreetMap. Some rural PHCs may not be tagged as "government" yet, so you can toggle between all nearby facilities and government/PHC-tagged ones. In emergencies, always dial 108 or 112.
+          </span>
+        </div>
+
+        <section class="toolbar mt-2" aria-label="Search nearby hospitals and PHCs">
+          <form id="locator-form" class="search-row">
+            <label class="sr-only" for="locator-query" data-i18n="locatorSearchLabel">Town, city, village, or PIN code</label>
+            <input
+              type="search"
+              id="locator-query"
+              class="input"
+              placeholder="Enter town, city, village, or PIN code (e.g. Guntur, Warangal, 500001)…"
+              minlength="2"
+              maxlength="120"
+              required
+            />
+            <button type="submit" class="btn btn--primary" data-i18n="locatorSearchBtn">
+              Search
+            </button>
+            <button type="button" class="btn btn--secondary" id="locator-geo-btn" data-i18n="locatorGeoBtn">
+              Use my location
+            </button>
+          </form>
+
+          <div class="locator-options">
+            <label class="toggle-inline" for="locator-govt-only">
+              <input type="checkbox" id="locator-govt-only" />
+              <span data-i18n="locatorGovtOnlyLabel">Government / PHC tagged only</span>
+            </label>
+
+            <label class="toggle-inline" for="locator-radius">
+              <span data-i18n="locatorRadiusLabel">Radius:</span>
+              <select id="locator-radius" class="input input--sm">
+                <option value="5000">5 km</option>
+                <option value="10000" selected>10 km</option>
+                <option value="20000">20 km</option>
+              </select>
+            </label>
+          </div>
+        </section>
+
+        <div id="locator-status" class="mt-1" aria-live="polite"></div>
+        <div id="locator-places" class="mt-1" aria-live="polite"></div>
+
+        <div id="locator-map-wrap" class="osm-map-wrap mt-2" hidden></div>
+
+        <p class="muted mt-1" id="locator-meta" aria-live="polite"></p>
+        <div id="locator-results" class="mt-1" aria-live="polite"></div>
+
+        <p class="mt-2">
+          <a class="btn btn--secondary" href="/index.html" data-i18n="backHome">← Back to Home</a>
+        </p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div data-i18n="footerLine1">AROGYAVANI · Team AG077 (VORTEX) · Zero-budget open healthcare assistant</div>
+        <div data-i18n="footerLine2">Privacy first: No conversation history is stored by default. Only your language choice is remembered in this browser.</div>
+      </div>
+    </footer>
+
+    <script src="/js/i18n.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/nav.js"></script>
+    <script src="/js/locator.js"></script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+SYNTHETIC DEMO DATA — NOT A REAL PATIENT REPORT
+Generated strictly for testing AROGYAVANI safely.
+
+Sample Lab: Demo Primary Health Centre Lab (Fictional)
+Patient ID: DEMO-002 (Synthetic)
+Date: 2026-12-01
+
+ROUTINE METABOLIC & THYROID PANEL
+---------------------------------
+Fasting Blood Glucose (FBS) : 112 mg/dL
+PPBS                        : 148 mg/dL
+HbA1c                       : 5.9 %
+Total Cholesterol           : 188 mg/dL
+HDL Cholesterol             : 46 mg/dL
+LDL Cholesterol             : 112 mg/dL
+Triglycerides               : 140 mg/dL
+Serum Creatinine            : 0.9 mg/dL
+TSH                         : 3.1 mIU/L
+ALT / SGPT                  : 32 U/L
+
+Note: Synthetic values chosen solely to demonstrate general reference-range flags.
+Always consult a qualified doctor for real medical reports.

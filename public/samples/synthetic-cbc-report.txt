@@ -1,0 +1,16 @@
+SYNTHETIC DEMO DATA — NOT A REAL PATIENT REPORT
+Generated strictly for testing AROGYAVANI safely.
+
+Sample Lab: Demo Community Health Lab (Fictional)
+Patient ID: DEMO-001 (Synthetic)
+Date: 2026-12-01
+
+COMPLETE BLOOD COUNT (CBC)
+--------------------------
+Hemoglobin (Hb)      : 10.8 g/dL
+WBC (TLC)            : 7800 cells/uL
+Platelet Count (PLT) : 138000 /uL
+RBC                  : 4.1 million/uL
+
+Note: Synthetic values chosen solely to demonstrate general reference-range flags.
+Always consult a qualified doctor for real medical reports.
